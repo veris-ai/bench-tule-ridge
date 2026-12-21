@@ -1,0 +1,9 @@
+Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #
+DEBIT,08/29/2025,Check #141,-88.00,CHECK_PAID,226.84,141
+DEBIT,08/29/2025,Orig CO Name:Wells Fargo Card Orig ID:3544365138 Desc Date:082925 CO Entry Descr:Ccpymt Sec:Web Trace#:036459947702918 Eed:250829 Ind ID:56470924407937 Ind Name:Joseph Carter Trn: 2418640006Vd,-500.00,ACH_DEBIT,314.84,
+CREDIT,08/29/2025,Online Transfer From Chk ...0034 Transaction#: 18617714489,500.00,ACCT_XFER,814.84,
+DEBIT,08/28/2025,Orig CO Name:Wells Fargo Card Orig ID:3544365138 Desc Date:082725 CO Entry Descr:Ccpymt Sec:Web Trace#:036459946057446 Eed:250828 Ind ID:56470924407937 Ind Name:Joseph Carter Trn: 2403193095Vd,-500.00,ACH_DEBIT,314.84,
+CREDIT,08/27/2025,Online Transfer From Chk ...0034 Transaction#: 18600487851,200.00,ACCT_XFER,814.84,
+CREDIT,08/27/2025,Online Transfer From Chk ...0034 Transaction#: 18597827018,500.00,ACCT_XFER,614.84,
+DEBIT,08/08/2025,Orig CO Name:Barclaycard US Orig ID:7022101310 Desc Date: CO Entry Descr:Creditcardsec:Web Trace#:100649832150008 Eed:250808 Ind ID:4072257572 Ind Name:Joseph Carter Trn: 2207945933Vd,-1000.00,ACH_DEBIT,114.84,
+CREDIT,08/07/2025,Online Transfer From Chk ...0034 Transaction#: 18393569215,1000.00,ACCT_XFER,1114.84,

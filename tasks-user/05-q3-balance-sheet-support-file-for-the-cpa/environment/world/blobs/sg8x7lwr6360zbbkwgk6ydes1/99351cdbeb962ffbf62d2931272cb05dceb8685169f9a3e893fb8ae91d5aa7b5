@@ -1,0 +1,12 @@
+Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #
+DEBIT,02/27/2026,"Orig CO Name:Paypal Orig ID:Paypalsi77 Desc Date:260227 CO Entry Descr:Inst Xfer Sec:Web Trace#:012372555783969 Eed:260227 Ind ID:Metaplatfor Ind Name:Tule Ridge Nutrition, 260227Olacf9 Trn: 0580061663Vd",-72.51,ACH_DEBIT,425.40,
+DEBIT,02/25/2026,"Orig CO Name:Shopify Inc. Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372556380404 Eed:260225 Ind ID:4253626287695 Ind Name:Tule Ridge Nutrition, Rgviu260225Piuwg7 Trn: 0566727043Vd",-39.00,ACH_DEBIT,497.91,
+DEBIT,02/20/2026,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372555348000 Eed:260220 Ind ID:1618289640347 Ind Name:Tule Ridge Nutrition, Rgviu260220Feykre Trn: 0514036778Vd",-3504.99,ACH_DEBIT,536.91,
+CREDIT,02/20/2026,Online Transfer From Chk ...0034 Transaction#: 20532217459,3500.00,ACCT_XFER,4041.90,
+DEBIT,02/19/2026,"Orig CO Name:Paypal Orig ID:Paypalsi77 Desc Date:260219 CO Entry Descr:Inst Xfer Sec:Web Trace#:012372553399991 Eed:260219 Ind ID:Google Youtube Ind Name:Tule Ridge Nutrition, 260219Zsjeaz Trn: 0501218421Vd",-13.99,ACH_DEBIT,541.90,
+CREDIT,02/18/2026,Online Transfer From Chk ...0034 Transaction#: 20509522345,5000.00,ACCT_XFER,555.89,
+DEBIT,02/18/2026,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372552023624 Eed:260218 Ind ID:9426957928424 Ind Name:Tule Ridge Nutrition, Rgviu260218Xzg8Ec Trn: 0491233958Vd",-4504.99,ACH_DEBIT,-4444.11,
+DEBIT,02/18/2026,"Orig CO Name:Zoom Communicati Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372551880206 Eed:260218 Ind ID:3538683584585 Ind Name:Tule Ridge Nutrition, Rgviu260217Xie5Xs Trn: 0498365586Vd",-5.00,ACH_DEBIT,60.88,
+DEBIT,02/12/2026,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372557753795 Eed:260212 Ind ID:1356418020936 Ind Name:Tule Ridge Nutrition, Rgviu260212Pfr9Tt Trn: 0435068138Vd",-1504.99,ACH_DEBIT,65.88,
+CREDIT,02/12/2026,Online Transfer From Chk ...0034 Transaction#: 20442540169,1500.00,ACCT_XFER,1570.87,
+DEBIT,02/12/2026,Orig CO Name:Ebay Comojxu6Axj Orig ID:1312467115 Desc Date:260212 CO Entry Descr:Payments Sec:Web Trace#:012372550320208 Eed:260212 Ind ID:A2Tqpwyfgru1E9F Ind Name:Diana Kim Trn: 0436099121Vd,-4.95,ACH_DEBIT,70.87,

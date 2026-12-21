@@ -1,0 +1,5 @@
+Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #
+DEBIT,05/30/2025,Orig CO Name:Barclaycard US Orig ID:7022101310 Desc Date: CO Entry Descr:Creditcardsec:Web Trace#:100649832738702 Eed:250530 Ind ID:4851622024 Ind Name:Joseph Carter Trn: 1507686102Vd,-500.00,ACH_DEBIT,153.02,
+CREDIT,05/29/2025,Online Transfer From Chk ...0034 Transaction#: 17660480905,500.00,ACCT_XFER,653.02,
+DEBIT,05/09/2025,Orig CO Name:Barclaycard US Orig ID:7022101310 Desc Date: CO Entry Descr:Creditcardsec:Web Trace#:100649836843423 Eed:250509 Ind ID:4503173540 Ind Name:Joseph Carter Trn: 1290599410Vd,-1000.00,ACH_DEBIT,153.02,
+CREDIT,05/08/2025,Online Transfer From Chk ...0034 Transaction#: 17455425405,1000.00,ACCT_XFER,1153.02,

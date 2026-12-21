@@ -1,0 +1,8 @@
+Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #
+CREDIT,06/26/2025,Online Transfer From Chk ...0034 Transaction#: 17952662245,1500.00,ACCT_XFER,394.40,
+DEBIT,06/26/2025,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372558225001 Eed:250626 Ind ID:7130318201614 Ind Name:Tule Ridge Nutrition, Trn: 1775371801Vd",-1504.99,ACH_DEBIT,-1105.60,
+DEBIT,06/20/2025,"Orig CO Name:Paypal Orig ID:Paypalsi77 Desc Date:250619 CO Entry Descr:Inst Xfer Sec:Web Trace#:012372556484979 Eed:250620 Ind ID:Google Youtube Ind Name:Tule Ridge Nutrition, 250619Grs8G8 Trn: 1717471556Vd",-13.99,ACH_DEBIT,399.39,
+DEBIT,06/16/2025,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372552417259 Eed:250616 Ind ID:3843403163060 Ind Name:Tule Ridge Nutrition, Trn: 1677353027Vd",-1004.99,ACH_DEBIT,413.38,
+CREDIT,06/16/2025,Online Transfer From Chk ...0034 Transaction#: 17840493866,1000.00,ACCT_XFER,1418.37,
+CREDIT,06/11/2025,Online Transfer From Chk ...0034 Transaction#: 17803854760,3000.00,ACCT_XFER,418.37,
+DEBIT,06/11/2025,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372555520461 Eed:250611 Ind ID:0252851685638 Ind Name:Tule Ridge Nutrition, Trn: 1625867984Vd",-3004.99,ACH_DEBIT,-2581.63,

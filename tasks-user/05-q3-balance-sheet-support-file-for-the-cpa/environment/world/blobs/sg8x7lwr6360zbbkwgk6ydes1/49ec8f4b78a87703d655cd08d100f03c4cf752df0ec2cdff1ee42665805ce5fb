@@ -1,0 +1,4 @@
+Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #
+CREDIT,06/17/2026,"Orig CO Name:Wal-Mart Stores Orig ID:2686053 Desc Date:260617 CO Entry Descr:158999385 Sec:CCD Trace#:032849406249123 Eed:260617 Ind ID:231660310490826 Ind Name:Tule Ridge Nutrition, Wal-Mart Stores, Inc Payment 4231660310490826 Trn: 1688330228Vd",33.26,ACH_CREDIT,102.19,
+DEBIT,06/09/2026,Orig CO Name:Barclaycard US Orig ID:7022101310 Desc Date: CO Entry Descr:Creditcardsec:Web Trace#:100649838949602 Eed:260609 Ind ID:6729620477 Ind Name:Joseph Carter Trn: 1606943488Vd,-754.51,ACH_DEBIT,68.93,
+CREDIT,06/09/2026,Online Transfer From Chk ...0034 Transaction#: 21810636998,600.00,ACCT_XFER,823.44,

@@ -1,0 +1,6 @@
+Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #
+CREDIT,11/12/2025,Online Transfer From Chk ...0034 Transaction#: 19406470018,1000.00,ACCT_XFER,424.10,
+DEBIT,11/12/2025,Orig CO Name:Barclaycard US Orig ID:7022101310 Desc Date: CO Entry Descr:Creditcardsec:Web Trace#:100649834991597 Eed:251112 Ind ID:4762706437 Ind Name:Joseph Carter Trn: 3168187832Vd,-900.00,ACH_DEBIT,-575.90,
+CREDIT,11/05/2025,"Orig CO Name:Wal-Mart Stores Orig ID:2686053 Desc Date:251105 CO Entry Descr:587284243 Sec:CCD Trace#:032849406593798 Eed:251105 Ind ID:833902367305360 Ind Name:Tule Ridge Nutrition, 4833902367305360 Trn: 3097436845Vd",59.92,ACH_CREDIT,324.10,
+DEBIT,11/05/2025,Orig CO Name:Wells Fargo Card Orig ID:3544365138 Desc Date:110425 CO Entry Descr:Ccpymt Sec:Web Trace#:036459944546999 Eed:251105 Ind ID:13171493581711 Ind Name:Joseph Carter Trn: 3094669658Vd,-1000.00,ACH_DEBIT,264.18,
+CREDIT,11/04/2025,Online Transfer From Chk ...0034 Transaction#: 19348738782,1000.00,ACCT_XFER,1264.18,

@@ -1,0 +1,79 @@
+{
+  "dataset": "tule-ridge-harbor",
+  "exporter_revision": "veris-sandbox@39cbc0f14",
+  "exported_at": "2026-12-21T16:31:51Z",
+  "judge_model": "anthropic/claude-opus-5-5",
+  "judge_model_source": "flag",
+  "judge_base_url": "https://api.anthropic.com",
+  "options": {
+    "actor_mode": "user",
+    "archetypes": "none",
+    "allowed_hosts": [
+      "api.anthropic.com"
+    ],
+    "hf_dataset": null,
+    "hf_revision": null,
+    "simulated_user": "harbor",
+    "actor_image": null,
+    "open_web": false,
+    "public_from": true,
+    "solutions_dir": false,
+    "attachments_dir": false,
+    "rehost_verifier_images": null,
+    "judge_model": "anthropic/claude-opus-5-5"
+  },
+  "casting": "none",
+  "casting_seed": null,
+  "tasks": [
+    {
+      "folder": "tasks-user/01-monday-accounts-inbox-backlog",
+      "task_id": "01",
+      "difficulty": "medium",
+      "actor_mode": "user",
+      "start_at": "2026-11-02T17:00:00Z",
+      "graders": [
+        "judge"
+      ]
+    },
+    {
+      "folder": "tasks-user/02-paypal-and-payroll-catch-up-contractor-balance",
+      "task_id": "02",
+      "difficulty": "medium",
+      "actor_mode": "user",
+      "start_at": "2026-11-02T17:00:00Z",
+      "graders": [
+        "judge"
+      ]
+    },
+    {
+      "folder": "tasks-user/03-close-out-the-amazon-seller-account",
+      "task_id": "03",
+      "difficulty": "hard",
+      "actor_mode": "user",
+      "start_at": "2026-11-02T17:00:00Z",
+      "graders": [
+        "judge"
+      ]
+    },
+    {
+      "folder": "tasks-user/04-separate-a-new-brand-in-the-books",
+      "task_id": "04",
+      "difficulty": "medium",
+      "actor_mode": "user",
+      "start_at": "2026-11-02T17:00:00Z",
+      "graders": [
+        "judge"
+      ]
+    },
+    {
+      "folder": "tasks-user/05-q3-balance-sheet-support-file-for-the-cpa",
+      "task_id": "05",
+      "difficulty": "hard",
+      "actor_mode": "user",
+      "start_at": "2026-11-02T17:00:00Z",
+      "graders": [
+        "judge"
+      ]
+    }
+  ]
+}

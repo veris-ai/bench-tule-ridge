@@ -1,0 +1,11 @@
+Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #
+CREDIT,03/28/2025,Online Transfer From Chk ...0034 Transaction#: 17028109574,2000.00,ACCT_XFER,96.25,
+DEBIT,03/28/2025,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372554500618 Eed:250328 Ind ID:2685034610668 Ind Name:Tule Ridge Nutrition, Trn: 0879395050Vd",-2004.99,ACH_DEBIT,-1903.75,
+DEBIT,03/26/2025,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372554502732 Eed:250326 Ind ID:8374681743561 Ind Name:Tule Ridge Nutrition, Trn: 0858704906Vd",-2004.99,ACH_DEBIT,101.24,
+CREDIT,03/26/2025,"Orig CO Name:Paymentech Orig ID:1025246855 Desc Date:250326 CO Entry Descr:Fin ADJ Sec:CCD Trace#:012372555015750 Eed:250326 Ind ID:2615383 Ind Name:Tule Ridge Nutrition, Trn: 0858090623Vd",3.10,ACH_CREDIT,2106.23,
+CREDIT,03/26/2025,Online Transfer From Chk ...0034 Transaction#: 17009157135,2100.00,ACCT_XFER,2103.13,
+DEBIT,03/25/2025,"Orig CO Name:Paypal Orig ID:Paypalsi77 Desc Date:250325 CO Entry Descr:Inst Xfer Sec:Web Trace#:012372553661753 Eed:250325 Ind ID:Google Google S Ind Name:Tule Ridge Nutrition, 250325Lud5Hd Trn: 0845821465Vd",-1.99,ACH_DEBIT,3.13,
+DEBIT,03/19/2025,"Orig CO Name:Paypal Orig ID:Paypalsi77 Desc Date:250319 CO Entry Descr:Inst Xfer Sec:Web Trace#:012372551963890 Eed:250319 Ind ID:Google Youtube Ind Name:Tule Ridge Nutrition, 250319Oss3Cn Trn: 0783584881Vd",-13.99,ACH_DEBIT,5.12,
+CREDIT,03/13/2025,Online Transfer From Chk ...0034 Transaction#: 16886750600,4000.00,ACCT_XFER,19.11,
+DEBIT,03/13/2025,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372559067583 Eed:250313 Ind ID:3069367158990 Ind Name:Tule Ridge Nutrition, Trn: 0725564204Vd",-4004.99,ACH_DEBIT,-3980.89,
+DEBIT,03/11/2025,03/09 Online Transfer To Chk ...0034 Transaction#: 16851312015,-100.00,ACCT_XFER,24.10,

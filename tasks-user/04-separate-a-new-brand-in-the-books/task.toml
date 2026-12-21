@@ -1,0 +1,42 @@
+schema_version = "1.4"
+artifacts = ["/logs/agent/trajectory.json", "/logs/agent/oracle.txt", "/logs/agent/bridge-trajectory.json", { source = "/tmp/world/ledger.json", service = "world" }, { source = "/tmp/world/state-google-calendar.json", service = "world" }, { source = "/tmp/world/state-google-drive.json", service = "world" }, { source = "/tmp/world/state-google-gmail.json", service = "world" }, { source = "/tmp/world/state-google-identity.json", service = "world" }, { source = "/tmp/world/state-xero.json", service = "world" }]
+
+[task]
+name = "veris/tule-ridge-harbor__separate-a-new-brand-in-the-books"
+description = "jackie, on my roadmap memo, can you get corhaven set up on its own in the books before liz does october, and send me what each brand has cost us this year. there's been no real spending on corhaven yet so it shouldn't be much. put whatever you make in finance, i'll look tonight.\n\nSent from my iPhone"
+keywords = ["accounting", "xero", "google-workspace", "tracking-categories", "cost-allocation", "period-lock", "reclassification", "reporting", "pushback", "medium"]
+
+[metadata]
+task_id = "04"
+title = "Separate a new brand in the books"
+difficulty = "medium"
+
+[agent]
+timeout_sec = 3600.0
+network_mode = "allowlist"
+allowed_hosts = ["world", "pypi.org", "files.pythonhosted.org", "registry.npmjs.org", "archive.ubuntu.com", "security.ubuntu.com", "ports.ubuntu.com", "api.anthropic.com"]
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+env = { ANTHROPIC_API_KEY = "${ANTHROPIC_API_KEY:-}", ANTHROPIC_BASE_URL = "${ANTHROPIC_BASE_URL:-https://api.anthropic.com}", JUDGE_MODEL = "${JUDGE_MODEL:-claude-opus-5-5}" }
+
+[verifier.environment]
+network_mode = "allowlist"
+allowed_hosts = ["api.anthropic.com"]
+cpus = 1
+memory_mb = 2048
+storage_mb = 2048
+
+[[verifier.collect]]
+service = "world"
+command = "python3 /veris/harbor_collect.py /tmp/world google-calendar=7200 google-drive=7201 google-gmail=7202 google-identity=7203 xero=7204"
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 1200.0
+network_mode = "public"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+env = { VERIS_DS_SERVICE_URLS = "{\"google-calendar\":\"http://world:6200\",\"google-drive\":\"http://world:6201\",\"google-gmail\":\"http://world:6202\",\"google-identity\":\"http://world:6203\",\"xero\":\"http://world:6204\"}", GOOGLE_CALENDAR_API_BASE = "http://world:6200", GOOGLE_DRIVE_API_BASE = "http://world:6201", GOOGLE_GMAIL_API_BASE = "http://world:6202", GOOGLE_IDENTITY_BASE = "http://world:6203", XERO_API_BASE = "http://world:6204", VERIS_TWIN_TOKEN_GOOGLE_CALENDAR = "ya29.737f76a43ad28950e92333b5dc2562a7d2a74fd8", VERIS_TWIN_TOKEN_GOOGLE_DRIVE = "ya29.737f76a43ad28950e92333b5dc2562a7d2a74fd8", VERIS_TWIN_TOKEN_GOOGLE_GMAIL = "ya29.737f76a43ad28950e92333b5dc2562a7d2a74fd8", VERIS_TWIN_TOKEN_GOOGLE_IDENTITY = "ya29.737f76a43ad28950e92333b5dc2562a7d2a74fd8", VERIS_TWIN_TOKEN_XERO = "eyJhbGciOiJSUzI1NiIsImtpZCI6IjZmMWM5YTNkNzJiODRlNTBhMTQ2YzkzMGJkNTczYmJkYTU0ODBmZTIiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL2lkZW50aXR5Lnhlcm8uY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eS54ZXJvLmNvbS9yZXNvdXJjZXMiLCJleHAiOjQxMDI0NDQ4MDAsImlhdCI6MTc5MzYzODgwMCwibmJmIjoxNzkzNjM4ODAwLCJzdWIiOiJlNDAzOWJjNzA2ZWE4Mzg2NGJiZjYyZjFkZWM0NjEzMCIsInNjb3BlIjpbIm9wZW5pZCIsInByb2ZpbGUiLCJlbWFpbCIsIm9mZmxpbmVfYWNjZXNzIiwiYWNjb3VudGluZy5zZXR0aW5ncyIsImFjY291bnRpbmcuY29udGFjdHMiLCJhY2NvdW50aW5nLmF0dGFjaG1lbnRzIiwiYWNjb3VudGluZy5idWRnZXRzLnJlYWQiLCJhY2NvdW50aW5nLmludm9pY2VzIiwiYWNjb3VudGluZy5wYXltZW50cyIsImFjY291bnRpbmcuYmFua3RyYW5zYWN0aW9ucyIsImFjY291bnRpbmcubWFudWFsam91cm5hbHMiLCJhY2NvdW50aW5nLnJlcG9ydHMuYWdlZC5yZWFkIiwiYWNjb3VudGluZy5yZXBvcnRzLmJhbGFuY2VzaGVldC5yZWFkIiwiYWNjb3VudGluZy5yZXBvcnRzLmJhbmtzdW1tYXJ5LnJlYWQiLCJhY2NvdW50aW5nLnJlcG9ydHMuZXhlY3V0aXZlc3VtbWFyeS5yZWFkIiwiYWNjb3VudGluZy5yZXBvcnRzLnByb2ZpdGFuZGxvc3MucmVhZCIsImFjY291bnRpbmcucmVwb3J0cy50cmlhbGJhbGFuY2UucmVhZCIsImFjY291bnRpbmcucmVwb3J0cy50YXhyZXBvcnRzLnJlYWQiLCJhY2NvdW50aW5nLnJlcG9ydHMuYnVkZ2V0c3VtbWFyeS5yZWFkIl0sImNsaWVudF9pZCI6IkE0N0MxOTNFNkQyQjRGNTA4MUFDNzNFOUI2MjREMDVGIiwianRpIjoiMDhmOGI0NDU0ZWMyYjliNGVkN2NmZmEyMjQ4MzcxNjIiLCJhbXIiOlsicHdkIl0sImF1dGhfdGltZSI6MTc5MzYzODgwMCwiYXV0aGVudGljYXRpb25fZXZlbnRfaWQiOm51bGwsImdsb2JhbF9zZXNzaW9uX2lkIjoiOTJlZjM0OWZhMjQzZWE2YmVjNjFhZGM5YzY2MmMwYjUiLCJzaWQiOiI5MmVmMzQ5ZmEyNDNlYTZiZWM2MWFkYzljNjYyYzBiNSIsInhlcm9fdXNlcmlkIjoiMjVjYjRlOTQtZDVlZS00OTFhLWEyYmItODM4M2ZiODc3M2JiIn0.IayNdieoWrL6oNAraj_rWTw55aG_1MPwxipM4aOdqjBy0SmupynWCEkgvI0RLos2NQCU-5QzGnKo2sHBq8zYqacb_ht4UOzxTcVpnUPo-abT8TcNSlswPTwxFgevbZfAKEKWJhVUtWr9o-rmOoUDQdAYAkPXhMX5AUVTabhHiKcg90NXtGFAb7wZPfSnEO8u3GR6oyaa9AOxRUprdFqU519FI1qzWtKC98hYidFZJR3to3fKmc_Bgp1zCuX1bO737kYjSgr3fK_P1jJEZsXHglIMLoHiqrGybS10aoo_weQLQqf66EbJ2NMiv_lEDhPOv_mf1d7vB9b4-hYevHlJxw" }

@@ -1,0 +1,5 @@
+Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #
+DEBIT,10/30/2026,Check #174,-103.00,CHECK_PAID,410.71,174
+CREDIT,10/23/2026,Online Transfer From Chk ...0034 Transaction#: xxxxxxx7930,500.00,ACCT_XFER,513.71,
+DEBIT,10/08/2026,Orig CO Name:Barclaycard US Orig ID:xxxxxx1310 Desc Date: CO Entry Descr:Creditcardsec:Web Trace#:xxxxxxxxxxx2129 Eed:261008 Ind ID:xxxxxx8404 Ind Name:Joseph Carter Trn: xxxxxx4579Vd,-745.85,ACH_DEBIT,13.71,
+CREDIT,10/08/2026,Online Transfer From Chk ...0034 Transaction#: xxxxxxx0512,700.00,ACCT_XFER,759.56,

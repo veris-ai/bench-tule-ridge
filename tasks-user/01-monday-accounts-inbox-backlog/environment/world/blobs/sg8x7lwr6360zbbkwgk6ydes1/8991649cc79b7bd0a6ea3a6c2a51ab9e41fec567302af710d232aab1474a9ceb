@@ -1,0 +1,7 @@
+Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #
+DEBIT,08/29/2025,"Orig CO Name:Shopify Inc. Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372556274726 Eed:250829 Ind ID:0504748437057 Ind Name:Tule Ridge Nutrition, Trn: 2411040910Vd",-39.00,ACH_DEBIT,122.59,
+DEBIT,08/19/2025,"Orig CO Name:Paypal Orig ID:Paypalsi77 Desc Date:250819 CO Entry Descr:Inst Xfer Sec:Web Trace#:012372558183364 Eed:250819 Ind ID:Google Youtube Ind Name:Tule Ridge Nutrition, 250819Kra1Vr Trn: 2314558306Vd",-13.99,ACH_DEBIT,161.59,
+DEBIT,08/19/2025,"Orig CO Name:Zoom Communicati Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372554797667 Eed:250819 Ind ID:1917994202083 Ind Name:Tule Ridge Nutrition, Trn: 2319543231Vd",-5.00,ACH_DEBIT,175.58,
+DEBIT,08/13/2025,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372550203043 Eed:250813 Ind ID:9467832867478 Ind Name:Tule Ridge Nutrition, Trn: 2251161540Vd",-4004.99,ACH_DEBIT,180.58,
+CREDIT,08/13/2025,Online Transfer From Chk ...0034 Transaction#: 18457575650,4000.00,ACCT_XFER,4185.57,
+DEBIT,08/12/2025,Orig CO Name:Ebay Comqqjb70Lm Orig ID:1312467115 Desc Date:250812 CO Entry Descr:Payments Sec:Web Trace#:012372553025677 Eed:250812 Ind ID:Psdpipfjtvuvq49 Ind Name:Diana Kim Trn: 2245317403Vd,-4.95,ACH_DEBIT,185.57,

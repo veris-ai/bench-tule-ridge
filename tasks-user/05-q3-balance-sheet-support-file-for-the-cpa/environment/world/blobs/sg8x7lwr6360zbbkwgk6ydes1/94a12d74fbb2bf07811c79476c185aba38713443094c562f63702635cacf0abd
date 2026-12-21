@@ -1,0 +1,12 @@
+Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #
+CREDIT,02/28/2025,Online Transfer From Chk ...0034 Transaction#: 16737401303,2000.00,ACCT_XFER,124.10,
+DEBIT,02/28/2025,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372554623256 Eed:250228 Ind ID:5033033609177 Ind Name:Tule Ridge Nutrition, Trn: 0590457241Vd",-2004.99,ACH_DEBIT,-1875.90,
+CREDIT,02/27/2025,Online Transfer From Chk ...0034 Transaction#: 16727538434,2050.00,ACCT_XFER,129.09,
+DEBIT,02/27/2025,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372559532966 Eed:250227 Ind ID:5267901278292 Ind Name:Tule Ridge Nutrition, Trn: 0588711131Vd",-2004.99,ACH_DEBIT,-1920.91,
+DEBIT,02/26/2025,"Orig CO Name:Paypal Orig ID:Paypalsi77 Desc Date:250225 CO Entry Descr:Inst Xfer Sec:Web Trace#:012372555782010 Eed:250226 Ind ID:Google Google S Ind Name:Tule Ridge Nutrition, 250225Ihv5KP Trn: 0570664114Vd",-1.99,ACH_DEBIT,84.08,
+DEBIT,02/20/2025,"Orig CO Name:Paypal Orig ID:Paypalsi77 Desc Date:250219 CO Entry Descr:Inst Xfer Sec:Web Trace#:012372553078237 Eed:250220 Ind ID:Google Youtube Ind Name:Tule Ridge Nutrition, 250219Luydsy Trn: 0511340209Vd",-13.99,ACH_DEBIT,86.07,
+CREDIT,02/14/2025,Online Transfer From Chk ...0034 Transaction#: 16605516364,2500.00,ACCT_XFER,100.06,
+DEBIT,02/14/2025,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372554543713 Eed:250214 Ind ID:2160228574098 Ind Name:Tule Ridge Nutrition, Trn: 0454848538Vd",-2504.99,ACH_DEBIT,-2399.94,
+DEBIT,02/13/2025,"Orig CO Name:Jasmine Shepherd Orig ID:926757386U Desc Date: CO Entry Descr:Iat Paypalsec:Web Trace#:012372551288435 Eed:250213 Ind ID:5927150557408 Ind Name:Tule Ridge Nutrition, Trn: 0447849091Vd",-1504.99,ACH_DEBIT,105.05,
+CREDIT,02/13/2025,Online Transfer From Chk ...0034 Transaction#: 16597327365,1500.00,ACCT_XFER,1610.04,
+DEBIT,02/03/2025,"Orig CO Name:Paymentech Orig ID:1025246855 Desc Date:250203 CO Entry Descr:Fee Sec:CCD Trace#:012372553104890 Eed:250203 Ind ID:2615383 Ind Name:Tule Ridge Nutrition, Trn: 0340802967Vd",-283.60,ACH_DEBIT,110.04,

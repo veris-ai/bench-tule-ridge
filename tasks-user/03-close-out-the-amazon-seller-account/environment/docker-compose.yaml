@@ -1,0 +1,29 @@
+services:
+  main:
+    depends_on:
+      world:
+        condition: service_healthy
+  world:
+    build:
+      context: ./world
+    platform: linux/amd64
+    # Explicit: keeps the world out of Harbor's egress sidecar (expose: conflicts with it, and main must not share its loopback control port).
+    networks:
+    - default
+    mem_limit: 2g
+    expose:
+    - '6200'
+    - '6201'
+    - '6202'
+    - '6203'
+    - '6204'
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -fsS http://127.0.0.1:7200/veris/health && curl -fsS http://127.0.0.1:7201/veris/health
+        && curl -fsS http://127.0.0.1:7202/veris/health && curl -fsS http://127.0.0.1:7203/veris/health
+        && curl -fsS http://127.0.0.1:7204/veris/health
+      interval: 2s
+      timeout: 3s
+      retries: 300
+      start_period: 10s

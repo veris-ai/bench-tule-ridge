@@ -1,0 +1,12 @@
+jobs_dir: jobs
+n_attempts: 1
+n_concurrent_trials: 4
+user_agent:
+  name: claude-code
+  model_name: anthropic/claude-sonnet-5-5
+  user_persona_path: veris-user.md
+  bridge:
+    kind: acp
+    prompt_path: veris-bridge.md
+datasets:
+- path: tasks-user
