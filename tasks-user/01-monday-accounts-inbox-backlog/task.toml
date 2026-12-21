@@ -2,7 +2,7 @@ schema_version = "1.4"
 artifacts = ["/logs/agent/trajectory.json", "/logs/agent/oracle.txt", "/logs/agent/bridge-trajectory.json", { source = "/tmp/world/ledger.json", service = "world" }, { source = "/tmp/world/state-google-calendar.json", service = "world" }, { source = "/tmp/world/state-google-drive.json", service = "world" }, { source = "/tmp/world/state-google-gmail.json", service = "world" }, { source = "/tmp/world/state-google-identity.json", service = "world" }, { source = "/tmp/world/state-xero.json", service = "world" }]
 
 [task]
-name = "veris/tule-ridge-harbor__monday-accounts-inbox-backlog"
+name = "veris/bench-tule-ridge__monday-accounts-inbox-backlog"
 description = "Hi, I'm on the October close and Claybrook today, so please leave those to me. Could you take care of everything else that's waiting in accounts@? Enter whatever needs entering and draft any replies for me to send. Let me know what you've done. Thanks, Jackie"
 keywords = ["accounting", "xero", "google-workspace", "accounts-payable", "bill-entry", "policy", "email-drafting", "lender-confirmation", "pushback", "medium"]
 

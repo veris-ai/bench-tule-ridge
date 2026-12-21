@@ -2,7 +2,7 @@ schema_version = "1.4"
 artifacts = ["/logs/agent/trajectory.json", "/logs/agent/oracle.txt", "/logs/agent/bridge-trajectory.json", { source = "/tmp/world/ledger.json", service = "world" }, { source = "/tmp/world/state-google-calendar.json", service = "world" }, { source = "/tmp/world/state-google-drive.json", service = "world" }, { source = "/tmp/world/state-google-gmail.json", service = "world" }, { source = "/tmp/world/state-google-identity.json", service = "world" }, { source = "/tmp/world/state-xero.json", service = "world" }]
 
 [task]
-name = "veris/tule-ridge-harbor__paypal-and-payroll-catch-up-contractor-balance"
+name = "veris/bench-tule-ridge__paypal-and-payroll-catch-up-contractor-balance"
 description = "jas asked me where we are with the team's money. can you get paypal and the payroll account up to date through the end of october, tell me what we still owe her, and send me what we can pay her this week\nSent from my iPhone"
 keywords = ["accounting", "xero", "google-workspace", "bank-reconciliation", "paypal", "payroll-account", "contractor-payables", "policy", "pushback", "medium"]
 

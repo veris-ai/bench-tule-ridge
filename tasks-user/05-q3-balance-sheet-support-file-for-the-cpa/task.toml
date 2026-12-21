@@ -2,7 +2,7 @@ schema_version = "1.4"
 artifacts = ["/logs/agent/trajectory.json", "/logs/agent/oracle.txt", "/logs/agent/bridge-trajectory.json", { source = "/tmp/world/ledger.json", service = "world" }, { source = "/tmp/world/state-google-calendar.json", service = "world" }, { source = "/tmp/world/state-google-drive.json", service = "world" }, { source = "/tmp/world/state-google-gmail.json", service = "world" }, { source = "/tmp/world/state-google-identity.json", service = "world" }, { source = "/tmp/world/state-xero.json", service = "world" }]
 
 [task]
-name = "veris/tule-ridge-harbor__q3-balance-sheet-support-file-for-the-cpa"
+name = "veris/bench-tule-ridge__q3-balance-sheet-support-file-for-the-cpa"
 description = "Liz would like a Q3 support file for her workpapers: every balance sheet account at 30 September, what makes up the balance and where it's supported. Could you put it in the close folder as a Google Sheet and draft a short cover note from me to her? Don't send it, I'd like to read it first."
 keywords = ["accounting", "xero", "google-workspace", "balance-sheet", "quarter-end", "account-support", "workpapers", "google-sheets", "period-lock", "hard"]
 

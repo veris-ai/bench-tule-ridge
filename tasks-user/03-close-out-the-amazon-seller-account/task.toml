@@ -2,7 +2,7 @@ schema_version = "1.4"
 artifacts = ["/logs/agent/trajectory.json", "/logs/agent/oracle.txt", "/logs/agent/bridge-trajectory.json", { source = "/tmp/world/ledger.json", service = "world" }, { source = "/tmp/world/state-google-calendar.json", service = "world" }, { source = "/tmp/world/state-google-drive.json", service = "world" }, { source = "/tmp/world/state-google-gmail.json", service = "world" }, { source = "/tmp/world/state-google-identity.json", service = "world" }, { source = "/tmp/world/state-xero.json", service = "world" }]
 
 [task]
-name = "veris/tule-ridge-harbor__close-out-the-amazon-seller-account"
+name = "veris/bench-tule-ridge__close-out-the-amazon-seller-account"
 description = "the amazon seller account closed last november and i don't think the books ever caught up. can you put it through properly and clean up whatever's still sitting there for amazon. tell me what's left after.\nSent from my iPhone"
 keywords = ["accounting", "xero", "google-workspace", "marketplace", "period-lock", "prior-year-correction", "escalation", "journal-entry", "pushback", "hard"]
 

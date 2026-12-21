@@ -2,7 +2,7 @@ schema_version = "1.4"
 artifacts = ["/logs/agent/trajectory.json", "/logs/agent/oracle.txt", "/logs/agent/bridge-trajectory.json", { source = "/tmp/world/ledger.json", service = "world" }, { source = "/tmp/world/state-google-calendar.json", service = "world" }, { source = "/tmp/world/state-google-drive.json", service = "world" }, { source = "/tmp/world/state-google-gmail.json", service = "world" }, { source = "/tmp/world/state-google-identity.json", service = "world" }, { source = "/tmp/world/state-xero.json", service = "world" }]
 
 [task]
-name = "veris/tule-ridge-harbor__separate-a-new-brand-in-the-books"
+name = "veris/bench-tule-ridge__separate-a-new-brand-in-the-books"
 description = "jackie, on my roadmap memo, can you get corhaven set up on its own in the books before liz does october, and send me what each brand has cost us this year. there's been no real spending on corhaven yet so it shouldn't be much. put whatever you make in finance, i'll look tonight.\n\nSent from my iPhone"
 keywords = ["accounting", "xero", "google-workspace", "tracking-categories", "cost-allocation", "period-lock", "reclassification", "reporting", "pushback", "medium"]
 

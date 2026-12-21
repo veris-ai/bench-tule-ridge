@@ -1,4 +1,4 @@
-FROM ghcr.io/veris-ai/tule-ridge-harbor/bundle@sha256:8d6cbf52681d01dfb6fcadf42a626be0b09a166ee2d13d1fdb9f894763050c79
+FROM ghcr.io/veris-ai/bench-tule-ridge/bundle@sha256:d1715d2c74142618959290ff37c86fe27357290530f9bb6f6f93c1971486e0da
 COPY baseline/ /baseline/
 COPY blobs/ /veris/blobs/
 ENV VERIS_BLOB_REMOTE=file:///veris/blobs \

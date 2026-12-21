@@ -1,4 +1,4 @@
-# tule-ridge-harbor
+# bench-tule-ridge
 
 Five back-office accounting tasks from Veris's **Tule Ridge** world, packaged as
 [Harbor](https://harborframework.com) tasks and free to run.
@@ -39,7 +39,7 @@ harbor run -y -c harbor.yaml -p tasks-user -i "*amazon*" -a <agent> -m <model>  
 ```
 
 Requirements: Harbor ≥ 0.23, Docker on a Linux/amd64 host. The world image
-`ghcr.io/veris-ai/tule-ridge-harbor/bundle` is public, so no registry login is needed, and the
+`ghcr.io/veris-ai/bench-tule-ridge/bundle` is public, so no registry login is needed, and the
 world data ships in this repo (about 45 MB), so there is no separate data download.
 
 ## Layout
